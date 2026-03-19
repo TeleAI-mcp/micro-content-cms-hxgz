@@ -1,2 +1,3 @@
-# micro-content-cms-hxgz
-Automated issue comment bot repository
+# Micro Content Cms Hxgz
+
+Automated issue comment bot repository.
